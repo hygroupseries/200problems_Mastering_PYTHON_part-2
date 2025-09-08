@@ -1,6 +1,6 @@
 # Input: [4, 1, 9, 3] → Output: 9
 
-a = list(map(int, input("Enter Your data with sapces").split()))
+a = list(map(int, input("Enter Your data with spaces").split()))
 
 print(max(a))
 
